@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "468469861611",
+    "project_id": "healthguardianapp",
+    "storage_bucket": "healthguardianapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:468469861611:android:fe44d15a6c3d772fb842ae",
+        "android_client_info": {
+          "package_name": "com.example.health_awareness_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASZfxhiQvxHRFXRFU79aqnDlOXmhemb6g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
